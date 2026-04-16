@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: bankrules
+  ai:
+    openai:
+      api-key: sk-proj-<APIKEY>
+      chat:
+        options:
+          model: gpt-4o-mini
